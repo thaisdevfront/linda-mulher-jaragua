@@ -24,7 +24,11 @@
       src="https://www.facebook.com/tr?id=1664855265081116&ev=PageView&noscript=1"
       /></noscript>
       <!-- End Meta Pixel Code -->
-    <style>
+   
+
+
+
+<style>
       /* ===== RESET & VARIÁVEIS (Quiet Luxury) ===== */
       *,
       *::before,
@@ -1602,6 +1606,7 @@
         aspect-ratio: 1 / 1;
         max-height: 80vh;
         margin: 0 auto;
+        object-fit: cover
       }
 
       .hero-video {
@@ -1762,7 +1767,111 @@
           height: 187px;
         }
       }
+      /* HERO: VÍDEO QUADRADO SEM DISTORÇÃO */
+.hero-image-card.hero-video-card {
+    width: 100% !important;
+    max-width: 550px !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1 !important;
+    overflow: hidden;
+}
+
+.hero-image-card.hero-video-card .hero-video {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    display: block;
+}
+    
+
+      /* ===== CORREÇÃO DO VÍDEO HERO: QUADRADO SEM DISTORÇÃO ===== */
+      .hero-image-card.hero-video-card {
+        position: relative !important;
+        width: 100% !important;
+        max-width: 550px !important;
+        height: auto !important;
+        max-height: none !important;
+        aspect-ratio: 1 / 1 !important;
+        overflow: hidden;
+        box-sizing: border-box;
+      }
+
+      .hero-image-card.hero-video-card > .hero-video {
+        position: absolute !important;
+        inset: 0;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: contain !important;
+        object-position: center;
+        display: block;
+      }
+
+
+      /* ===== HERO: VÍDEO QUADRADO 1080x1080 SEM DISTORÇÃO ===== */
+      .hero-image-wrapper {
+        display: block !important;
+        width: 100% !important;
+        max-width: 550px !important;
+        min-width: 0 !important;
+        margin: 0 auto 30px !important;
+        padding-bottom: 30px !important;
+        box-sizing: border-box;
+      }
+
+      .hero-image-card.hero-video-card {
+        position: relative !important;
+        display: block !important;
+        width: 100% !important;
+        max-width: 550px !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        aspect-ratio: 1 / 1 !important;
+        margin: 0 auto !important;
+        padding: 0 !important;
+        overflow: hidden !important;
+        box-sizing: border-box !important;
+      }
+
+      .hero-image-card.hero-video-card > video.hero-video {
+        position: relative !important;
+        inset: auto !important;
+        display: block !important;
+        width: 100% !important;
+        height: auto !important;
+        aspect-ratio: 1 / 1 !important;
+        max-width: 100% !important;
+        max-height: none !important;
+        margin: 0 0 30px !important;
+        padding: 0 !important;
+        object-fit: contain !important;
+        object-position: center !important;
+        transform: none !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+      }
+
+      @media (max-width: 600px) {
+        .hero-image-wrapper {
+          width: 100% !important;
+          max-width: min(100%, 550px) !important;
+          padding: 0 12px 30px !important;
+          margin: 0 auto 30px !important;
+        }
+
+        .hero-image-card.hero-video-card {
+          width: 100% !important;
+          max-width: 100% !important;
+          aspect-ratio: 1 / 1 !important;
+        }
+      }
+
     </style>
+
+
+
+
+
   </head>
 
   <body>
